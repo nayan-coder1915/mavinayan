@@ -1,8 +1,10 @@
 from flask import Flask
+
 app = Flask(__name__)
 
-@app.route('/')
+@app.route("/")
 def home():
-    return "<h1>Namaste Vadodara! Hu coder chu</h1>"
+    return "Hello World!"
 
-app.run(debug=True)
+if __name__ == '__main__':
+    app.run()
