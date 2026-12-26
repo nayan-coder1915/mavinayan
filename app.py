@@ -17,7 +17,7 @@ def home():
     <h1>Namaste Nitudi!</h1>
     <h2>I AM NAYAN</h2>
     <h3>ME TUMKO BAHOT MISS KARATA HU</h3>
-    <p>Gusso na kar Nitudi, Sorry 🥺❤️</p>
+    <p>🥺❤️</p>
     <button onclick="showPhoto()">Mane Click Karo</button>
     <div id="photo">
     <img src="https://i.postimg.cc/8cX2Qv0j/sorry-nitudi.jpg">
